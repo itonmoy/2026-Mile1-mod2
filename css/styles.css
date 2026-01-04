@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+
+.blog{
+    margin: 30px;
+    background-color: blueviolet;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    box-shadow: 20px 10px rgb(190, 157, 157);
+    border: 20px;
+    border-radius: 10px 20px;
+
+}
+
+/* .header, li{
+    display: inline;
+    background-color: aqua;
+    padding: 50px;
+} */
+
+nav{
+    background-color: blueviolet;
+    padding: 20px;
+    
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    text-align: justify;
+}
+
+nav ul li a{
+    text-decoration: none;
+    font-weight: 700;
+    color: white;
+}
